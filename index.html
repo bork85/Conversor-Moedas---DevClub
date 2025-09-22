@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor Multimoedas</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <img class="logo" src="./assets/logo.gif" alt="logo">
+    <main>        
+        <section class="inputs">            
+            <label> Converter <b>de</b>:
+                <select name="input-currency" id="ip-curr">
+                    <option value="real">R$ - Real</option>
+                    <option value="dolar">US$ - Dólar Americano</option>
+                    <option value="euro">€ - Euro</option>
+                    <option value="libra">£ - Libra Esterlina</option>
+                    <option value="bitcoin">₿ - Bitcoin</option>                    
+                </select>
+            </label>
+            <label> Converter <b>para</b>:
+                <select name="output-currency" id="op-curr">
+                    <option value="dolar">US$ - Dólar Americano</option>
+                    <option value="euro">€ - Euro</option>
+                    <option value="libra">£ - Libra Esterlina</option>
+                    <option value="bitcoin">₿ - Bitcoin</option>
+                    <option value="real">R$ - Real</option>
+                </select>
+            </label>
+            <label> Valor:
+                <input id="ip-value" type="number" placeholder="xxxx.xx">
+            </label>
+            <button class="bt-convert">Converter</button>
+        </section>
+        <section class="outputs">
+            <div>
+                <img class="logo-ip" src="./assets/brasil 2.png" alt="logo-ip-curr">
+                <p class="labelToConvert">Real</p>
+                <p class="valueToConvert">R$ 0,00</p>
+            </div>
+            <img class="arrow" src="./assets/Vector.png" alt="arrow-img">
+            <div>
+                <img class="logo-op" src="./assets/estados-unidos (1) 1.png" alt="logo-op-curr">
+                <p class="labelConverted">Dolar Americano</p>
+                <p class="valueConverted">US$ 0.00</p>
+            </div>
+        </section>
+    </main>
+</body>
+<script src="./scripts.js"> </script>
+
+</html>

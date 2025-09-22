@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    color: #777777;
+    outline: none;
+}
+
+body {
+    background-color: #8A51FC;
+    width: 100ew;
+    height: 100eh;
+}
+
+.logo {
+    width: 300px;
+    display: block;
+    margin: 12px auto 16px;
+}
+
+main {
+    width: 375px;
+    border-radius: 20px;
+    background: #F4F4F4;
+    border: none;
+    padding: 44px 24px 24px;
+    margin: 0 auto;
+}
+
+label {
+    color: #777777;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+select,
+input {
+    margin-bottom: 12px;
+    height: 48px;
+    border-radius: 4px;
+    border: 1px solid #BBBBBB;
+    background: #FFFFFF;
+    width: 100%;
+    font-weight: 700;
+    padding-left: 20px;
+}
+
+button {
+    width: 100%;
+    border-radius: 5px;
+    background: #772FD3;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    height: 48px;
+    margin-top: 15px;
+    border: none;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.5;
+}
+
+.outputs {
+    margin: 30px auto 0;
+    border-radius: 20px;
+    border: 1px solid #772FD3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+}
+
+div {
+    margin: 13px auto;
+}
+
+p {
+    display: block;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.arrow {
+    width: 35px;
+    margin: 0 auto;
+}
+
+.valueToConvert, .valueConverted {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo-ip,
+.logo-op {
+    display: block;
+    margin: 0 auto;
+}
